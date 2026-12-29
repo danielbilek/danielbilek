@@ -9,7 +9,6 @@ Build tools so I never do the same thing twice. Writing about stuff.
 ## Projects
 
 - **[Write.md](https://writemd.app/)**: a free, open-source Markdown editor for macOS.
-- **Keyspool**: a text expander for Mac. Coming soon.
 
 All of my code is written by AI agents now. I decide what gets built, read the diffs, and throw away what's wrong.
 
